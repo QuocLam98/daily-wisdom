@@ -20,3 +20,9 @@ Version 1.0 Draft for Approval | 10/12/2026
 - 12_Product_Success_Metrics.md
 - 13_Preliminary_Budget_TCO.md
 - 14_Discovery_Approval_Checklist.md
+
+## Mã nguồn ứng dụng
+
+Khung ứng dụng Flutter (Android/iOS) chạy ngầm bằng widget và thông báo cục bộ, nằm trong `lib/`, `android/`, `ios/`, `tools/`.
+Xem [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) để biết kiến trúc, cách thiết lập lần đầu và quy trình nội dung.
+Gói nội dung đóng sẵn hiện chỉ là **dữ liệu mẫu**.

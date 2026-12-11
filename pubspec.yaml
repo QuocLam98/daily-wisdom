@@ -1,0 +1,30 @@
+name: daily_wisdom
+description: "Lời Bác Mỗi Ngày (Daily Wisdom) – Widget First, Offline First, Verified Content First."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"  # Flutter >= 3.27
+
+# Chỉ dùng thư viện cần thiết (DEC-PS-014). Không Analytics SDK, không ads (DEC-PS-006, MON-002).
+dependencies:
+  flutter:
+    sdk: flutter
+  home_widget: ^0.7.0              # chia sẻ dữ liệu với widget native, quick add, tap mở app
+  flutter_local_notifications: ^17.2.4  # thông báo cục bộ hằng ngày (FR-014)
+  timezone: ^0.9.4
+  workmanager: ^0.6.0              # tác vụ nền định kỳ Android: gia hạn lịch widget/thông báo
+  shared_preferences: ^2.3.2       # settings + favorites (cục bộ)
+  path_provider: ^2.1.4            # vùng lưu riêng của app cho gói nội dung
+  http: ^1.2.2                     # tải gói nội dung qua HTTPS (DR-022)
+  cryptography: ^2.7.0             # xác thực chữ ký Ed25519 gói nội dung (SEC-027)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/

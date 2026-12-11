@@ -35,3 +35,7 @@ DerivedData/
 xcuserdata/
 *.xcworkspace/xcuserdata/
 ios/Flutter/ephemeral/
+
+# Content signing keys (never commit)
+*.pem
+keys/

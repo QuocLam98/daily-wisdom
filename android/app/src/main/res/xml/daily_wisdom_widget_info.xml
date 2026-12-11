@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- updatePeriodMillis=0: không dùng cơ chế 30 phút của OS; đổi ngày bằng alarm + WorkManager (tiết kiệm pin). -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="110dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="40dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:maxResizeWidth="530dp"
+    android:maxResizeHeight="450dp"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/widget_daily"
+    android:initialKeyguardLayout="@layout/widget_daily"
+    android:previewLayout="@layout/widget_daily"
+    android:description="@string/widget_description"
+    android:widgetCategory="home_screen|keyguard" />

@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "0.0.0-sample",
+  "sequence": 0,
+  "publishedAt": "2026-12-11",
+  "topics": [
+    {
+      "id": "dao-duc",
+      "name": "Đạo đức, lối sống"
+    },
+    {
+      "id": "ky-luat",
+      "name": "Kỷ luật, trách nhiệm"
+    },
+    {
+      "id": "hoc-tap",
+      "name": "Học tập, rèn luyện"
+    },
+    {
+      "id": "doan-ket",
+      "name": "Đoàn kết, đồng đội"
+    },
+    {
+      "id": "lao-dong",
+      "name": "Lao động, công tác"
+    },
+    {
+      "id": "phung-su",
+      "name": "Phụng sự Tổ quốc, nhân dân"
+    },
+    {
+      "id": "can-kiem",
+      "name": "Cần, kiệm, liêm, chính"
+    },
+    {
+      "id": "y-chi",
+      "name": "Ý chí, nghị lực"
+    },
+    {
+      "id": "quan-doi",
+      "name": "Xây dựng quân đội"
+    },
+    {
+      "id": "van-hoa",
+      "name": "Văn hóa, ứng xử"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "SAMPLE-001",
+      "order": 1,
+      "text": "[MẪU 001] Nội dung nguyên văn chờ SME bổ sung từ nguồn đã kiểm chứng – chủ đề \"Đạo đức, lối sống\".",
+      "widgetExcerpt": "[MẪU 001] Trích ngắn cho widget – chờ duyệt.",
+      "lockExcerpt": "[MẪU 001] Trích màn hình khóa",
+      "inlineExcerpt": "Mẫu 001",
+      "author": "Tác giả mẫu",
+      "topic": "dao-duc",
+      "tags": [
+        "mau"
+      ],
+      "source": "[Nguồn mẫu – chưa xác định]",
+      "sourceLocator": "Tập ?, trang ?, ấn bản ?",
+      "context": "[Bối cảnh mẫu – nội dung giải thích tách riêng khỏi nguyên văn]",
+      "explanation": null,
+      "reviewStatus": "placeholder",
+      "reviewers": [],
+      "reviewDate": null,
+      "version": 1,
+      "usageRights": "TBD"
+    },
+    {
+      "id": "SAMPLE-002",
+      "order": 2,
+      "text": "[MẪU 002] Nội dung nguyên văn chờ SME bổ sung từ nguồn đã kiểm chứng – chủ đề \"Kỷ luật, trách nhiệm\".",
+      "widgetExcerpt": "[MẪU 002] Trích ngắn cho widget – chờ duyệt.",
+      "lockExcerpt": "[MẪU 002] Trích màn hình khóa",
+      "inlineExcerpt": "Mẫu 002",
+      "author": "Tác giả mẫu",
+      "topic": "ky-luat",
+      "tags": [
+        "mau"
+      ],
+      "source": "[Nguồn mẫu – chưa xác định]",
+      "sourceLocator": "Tập ?, trang ?, ấn bản ?",
+      "context": "[Bối cảnh mẫu – nội dung giải thích tách riêng khỏi nguyên văn]",
+      "explanation": null,
+      "reviewStatus": "placeholder",
+      "reviewers": [],
+      "reviewDate": null,
+      "version": 1,
+      "usageRights": "TBD"
+    },
+    {
+      "id": "SAMPLE-003",
+      "order": 3,
+      "text": "[MẪU 003] Nội dung nguyên văn chờ SME bổ sung từ nguồn đã kiểm chứng – chủ đề \"Học tập, rèn luyện\".",
+      "widgetExcerpt": "[MẪU 003] Trích ngắn cho widget – chờ duyệt.",
+      "lockExcerpt": "[MẪU 003] Trích màn hình khóa",
+      "inlineExcerpt": "Mẫu 003",
+      "author": "Tác giả mẫu",
+      "topic": "hoc-tap",
+      "tags": [
+        "mau"
+      ],
+      "source": "[Nguồn mẫu – chưa xác định]",
+      "sourceLocator": "Tập ?, trang ?, ấn bản ?",
+      "context": "[Bối cảnh mẫu – nội dung giải thích tách riêng khỏi nguyên văn]",
+      "explanation": null,
+      "reviewStatus": "placeholder",
+      "reviewers": [],
+      "reviewDate": null,
+      "version": 1,
+      "usageRights": "TBD"
+    },
+    {
+      "id": "SAMPLE-004",
+      "order": 4,
+      "text": "[MẪU 004] Nội dung nguyên văn chờ SME bổ sung từ nguồn đã kiểm chứng – chủ đề \"Đoàn kết, đồng đội\".",
+      "widgetExcerpt": "[MẪU 004] Trích ngắn cho widget – chờ duyệt.",
+      "lockExcerpt": "[MẪU 004] Trích màn hình khóa",
+      "inlineExcerpt": "Mẫu 004",
+      "author": "Tác giả mẫu",
+      "topic": "doan-ket",
+      "tags": [
+        "mau"
+      ],
+      "source": "[Nguồn mẫu – chưa xác định]",
+      "sourceLocator": "Tập ?, trang ?, ấn bản ?",
+      "context": "[Bối cảnh mẫu – nội dung giải thích tách riêng khỏi nguyên văn]",
+      "explanation": null,
+      "reviewStatus": "placeholder",
+      "reviewers": [],
+      "reviewDate": null,
+      "version": 1,
+      "usageRights": "TBD"
+    },
+    {
+      "id": "SAMPLE-005",
+      "order": 5,
+      "text": "[MẪU 005] Nội dung nguyên văn chờ SME bổ sung từ nguồn đã kiểm chứng – chủ đề \"Lao động, công tác\".",
+      "widgetExcerpt": "[MẪU 005] Trích ngắn cho widget – chờ duyệt.",
+      "lockExcerpt": "[MẪU 005] Trích màn hình khóa",
+      "inlineExcerpt": "Mẫu 005",
+      "author": "Tác giả mẫu",
+      "topic": "lao-dong",
+      "tags": [
+        "mau"
+      ],
+      "source": "[Nguồn mẫu – chưa xác định]",
+      "sourceLocator": "Tập ?, trang ?, ấn bản ?",
+      "context": "[Bối cảnh mẫu – nội dung giải thích tách riêng khỏi nguyên văn]",
+      "explanation": null,
+      "reviewStatus": "placeholder",
+      "reviewers": [],
+      "reviewDate": null,
+      "version": 1,
+      "usageRights": "TBD"
+    },
+    {
+      "id": "SAMPLE-006",
+      "order": 6,
+      "text": "[MẪU 006] Nội dung nguyên văn chờ SME bổ sung từ nguồn đã kiểm chứng – chủ đề \"Phụng sự Tổ quốc, nhân dân\".",
+      "widgetExcerpt": "[MẪU 006] Trích ngắn cho widget – chờ duyệt.",
+      "lockExcerpt": "[MẪU 006] Trích màn hình khóa",
+      "inlineExcerpt": "Mẫu 006",
+      "author": "Tác giả mẫu",
+      "topic": "phung-su",
+      "tags": [
+        "mau"
+      ],
+      "source": "[Nguồn mẫu – chưa xác định]",
+      "sourceLocator": "Tập ?, trang ?, ấn bản ?",
+      "context": "[Bối cảnh mẫu – nội dung giải thích tách riêng khỏi nguyên văn]",
+      "explanation": null,
+      "reviewStatus": "placeholder",
+      "reviewers": [],
+      "reviewDate": null,
+      "version": 1,
+      "usageRights": "TBD"
+    },
+    {
+      "id": "SAMPLE-007",
+      "order": 7,
+      "text": "[MẪU 007] Nội dung nguyên văn chờ SME bổ sung từ nguồn đã kiểm chứng – chủ đề \"Cần, kiệm, liêm, chính\".",
+      "widgetExcerpt": "[MẪU 007] Trích ngắn cho widget – chờ duyệt.",
+      "lockExcerpt": "[MẪU 007] Trích màn hình khóa",
+      "inlineExcerpt": "Mẫu 007",
+      "author": "Tác giả mẫu",
+      "topic": "can-kiem",
+      "tags": [
+        "mau"
+      ],
+      "source": "[Nguồn mẫu – chưa xác định]",
+      "sourceLocator": "Tập ?, trang ?, ấn bản ?",
+      "context": "[Bối cảnh mẫu – nội dung giải thích tách riêng khỏi nguyên văn]",
+      "explanation": null,
+      "reviewStatus": "placeholder",
+      "reviewers": [],
+      "reviewDate": null,
+      "version": 1,
+      "usageRights": "TBD"
+    },
+    {
+      "id": "SAMPLE-008",
+      "order": 8,
+      "text": "[MẪU 008] Nội dung nguyên văn chờ SME bổ sung từ nguồn đã kiểm chứng – chủ đề \"Ý chí, nghị lực\".",
+      "widgetExcerpt": "[MẪU 008] Trích ngắn cho widget – chờ duyệt.",
+      "lockExcerpt": "[MẪU 008] Trích màn hình khóa",
+      "inlineExcerpt": "Mẫu 008",
+      "author": "Tác giả mẫu",
+      "topic": "y-chi",
+      "tags": [
+        "mau"
+      ],
+      "source": "[Nguồn mẫu – chưa xác định]",
+      "sourceLocator": "Tập ?, trang ?, ấn bản ?",
+      "context": "[Bối cảnh mẫu – nội dung giải thích tách riêng khỏi nguyên văn]",
+      "explanation": null,
+      "reviewStatus": "placeholder",
+      "reviewers": [],
+      "reviewDate": null,
+      "version": 1,
+      "usageRights": "TBD"
+    },
+    {
+      "id": "SAMPLE-009",
+      "order": 9,
+      "text": "[MẪU 009] Nội dung nguyên văn chờ SME bổ sung từ nguồn đã kiểm chứng – chủ đề \"Xây dựng quân đội\".",
+      "widgetExcerpt": "[MẪU 009] Trích ngắn cho widget – chờ duyệt.",
+      "lockExcerpt": "[MẪU 009] Trích màn hình khóa",
+      "inlineExcerpt": "Mẫu 009",
+      "author": "Tác giả mẫu",
+      "topic": "quan-doi",
+      "tags": [
+        "mau"
+      ],
+      "source": "[Nguồn mẫu – chưa xác định]",
+      "sourceLocator": "Tập ?, trang ?, ấn bản ?",
+      "context": "[Bối cảnh mẫu – nội dung giải thích tách riêng khỏi nguyên văn]",
+      "explanation": null,
+      "reviewStatus": "placeholder",
+      "reviewers": [],
+      "reviewDate": null,
+      "version": 1,
+      "usageRights": "TBD"
+    },
+    {
+      "id": "SAMPLE-010",
+      "order": 10,
+      "text": "[MẪU 010] Nội dung nguyên văn chờ SME bổ sung từ nguồn đã kiểm chứng – chủ đề \"Văn hóa, ứng xử\".",
+      "widgetExcerpt": "[MẪU 010] Trích ngắn cho widget – chờ duyệt.",
+      "lockExcerpt": "[MẪU 010] Trích màn hình khóa",
+      "inlineExcerpt": "Mẫu 010",
+      "author": "Tác giả mẫu",
+      "topic": "van-hoa",
+      "tags": [
+        "mau"
+      ],
+      "source": "[Nguồn mẫu – chưa xác định]",
+      "sourceLocator": "Tập ?, trang ?, ấn bản ?",
+      "context": "[Bối cảnh mẫu – nội dung giải thích tách riêng khỏi nguyên văn]",
+      "explanation": null,
+      "reviewStatus": "placeholder",
+      "reviewers": [],
+      "reviewDate": null,
+      "version": 1,
+      "usageRights": "TBD"
+    }
+  ],
+  "specialDays": [],
+  "revoked": [],
+  "replacements": {}
+}

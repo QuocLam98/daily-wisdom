@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_header">LỜI BÁC MỖI NGÀY</string>
+    <string name="widget_description">Một lời dạy mỗi ngày, đọc được khi không có mạng</string>
+    <string name="widget_empty">Mở ứng dụng để tải lời dạy hôm nay</string>
+
+    <color name="widget_bg">#FFFBF3E4</color>
+    <color name="widget_text">#FF2B1A12</color>
+    <color name="widget_text_secondary">#FF6B4F3A</color>
+    <color name="widget_accent">#FFB3261E</color>
+</resources>
