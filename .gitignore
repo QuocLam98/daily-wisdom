@@ -1,0 +1,37 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Secrets & signing (never commit)
+.env
+*.env
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+key.properties
+GoogleService-Info.plist
+google-services.json
+
+# Flutter / Dart
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec_overrides.yaml
+
+# Android
+.gradle/
+local.properties
+android/app/release/
+
+# iOS
+Pods/
+DerivedData/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+ios/Flutter/ephemeral/
